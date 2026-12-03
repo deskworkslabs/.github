@@ -31,4 +31,24 @@ Each pack holds the skill, a playbook with three worked cases from Indian firms,
 | Cyber-Fraud First Response | ₹3,794.62 | [Buy](https://ethanhakim.in/buy/cyber-fraud-first-response-pack/) |
 | **All 10 packs** | **₹38,462.71** | [Buy](https://ethanhakim.in/buy/all-skill-packs/) |
 
+## Professional packs
+
+Full working packs: source code, templates, tests and sourced rule sets, licensed to one organisation. See them all at [ethanhakim.in/packs](https://ethanhakim.in/packs/).
+
+| Pack | Price | Buy |
+|---|---|---|
+| Crypto AML Typology Engine | ₹14,729.36 | [Buy](https://ethanhakim.in/buy/crypto-aml-typology-engine-full/) |
+| IR Log Triage | ₹11,862.45 | [Buy](https://ethanhakim.in/buy/ir-log-triage-full/) |
+| Evidence Hasher & Custody Log | ₹9,846.37 | [Buy](https://ethanhakim.in/buy/evidence-hasher-custody-full/) |
+| PMLA Starter Kit | ₹8,947.62 | [Buy](https://ethanhakim.in/buy/pmla-starter-kit-full/) |
+| AML Typologies & Red Flags | ₹6,847.29 | [Buy](https://ethanhakim.in/buy/aml-typologies-red-flags-full/) |
+| PMLA & AML Rules for India | ₹6,847.29 | [Buy](https://ethanhakim.in/buy/pmla-aml-rules-india-full/) |
+| Vendor Payment Fraud Shield | ₹6,438.19 | [Buy](https://ethanhakim.in/buy/vendor-payment-fraud-shield-full/) |
+| Digital Evidence & Forensics Rules | ₹5,927.18 | [Buy](https://ethanhakim.in/buy/digital-evidence-forensics-india-full/) |
+| Cyber-Fraud Response Rules | ₹5,927.18 | [Buy](https://ethanhakim.in/buy/cyber-fraud-response-india-full/) |
+| AI Anti-Cloning Kit | ₹5,274.83 | [Buy](https://ethanhakim.in/buy/ai-anti-cloning-kit-full/) |
+| Scam Typologies in India | ₹4,861.37 | [Buy](https://ethanhakim.in/buy/scam-typologies-india-full/) |
+| Impersonation Response Kit | ₹4,386.92 | [Buy](https://ethanhakim.in/buy/impersonation-response-kit-full/) |
+| **All 12 professional packs** | **₹66,149.37** | [Buy](https://ethanhakim.in/buy/all-full-packs/) |
+
 Paid packs are licensed to the buying organisation and are not shared on GitHub.
